@@ -44,6 +44,9 @@ Attention(Q, K, V) = softmax(Q·Kᵀ / √d_k) · V
 - 부동소수점 구현이 꼭 필요한 건 아니지만, 아래 맥락에서 하드웨어 이해를 보여줘야 한다: 고정소수점 연산, 자원 제약(곱셈기, 메모리, latency), 근사 전략(특히 softmax).
 - 구현 전에 작은 예제(예: 토큰 2개)를 손으로 풀고 Q, K, score, softmax, output을 직접 검증해 볼 것을 강하게 권장한다.
 
+## 사전 지식
+- [Attention 메커니즘 수학적 원리 정리](docs/prior-knowledge.md): [참고 사이트](https://resources.criodo.com/resources/attention-mechanism-math/)를 보고 직접 정리한 노트
+
 ## 면접에서 기대하는 것
 - 아키텍처 설명
 - 설계 결정 설명
