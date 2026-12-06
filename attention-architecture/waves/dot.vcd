@@ -1,0 +1,103 @@
+$date
+	Sun Dec  6 23:28:18 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_dot $end
+$var wire 10 ! q [9:0] $end
+$var wire 1 " done $end
+$var reg 4 # a [3:0] $end
+$var reg 4 $ b [3:0] $end
+$var reg 1 % clear $end
+$var reg 1 & clk $end
+$scope module dut $end
+$var wire 4 ' a [3:0] $end
+$var wire 4 ( b [3:0] $end
+$var wire 1 % clear $end
+$var wire 1 & clk $end
+$var wire 8 ) c [7:0] $end
+$var reg 1 " done $end
+$var reg 3 * j [2:0] $end
+$var reg 10 + q [9:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+bx +
+bx *
+b0 )
+b0 (
+b0 '
+0&
+1%
+b0 $
+b0 #
+x"
+bx !
+$end
+#5000
+0"
+b0 !
+b0 +
+b0 *
+1&
+#6000
+b101 )
+b101 $
+b101 (
+b1 #
+b1 '
+0%
+#10000
+0&
+#15000
+b1 *
+b101 !
+b101 +
+1&
+#16000
+b110 $
+b110 (
+b1100 )
+b10 #
+b10 '
+#20000
+0&
+#25000
+b10 *
+b10001 !
+b10001 +
+1&
+#26000
+b111 $
+b111 (
+b10101 )
+b11 #
+b11 '
+#30000
+0&
+#35000
+b11 *
+b100110 !
+b100110 +
+1&
+#36000
+b1000 $
+b1000 (
+b100000 )
+b100 #
+b100 '
+#40000
+0&
+#45000
+1"
+b100 *
+b1000110 !
+b1000110 +
+1&
+#46000
